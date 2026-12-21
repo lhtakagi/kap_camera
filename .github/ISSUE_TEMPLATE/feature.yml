@@ -1,0 +1,17 @@
+name: 功能建议 / Feature request
+description: 描述使用场景与希望改进的地方
+title: "[Idea] "
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景 / Use case
+      description: 目前拍摄或整理照片时遇到了什么困难？
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 希望实现的效果 / Desired outcome
+    validations:
+      required: true

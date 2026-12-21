@@ -1,0 +1,37 @@
+name: 故障反馈 / Bug report
+description: 拍摄、地址、水印或相册保存
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "请使用虚构地址，移除照片定位信息。 Public report — remove personal data."
+  - type: input
+    id: environment
+    attributes:
+      label: 设备型号、Android 和应用版本 / Device and versions
+      placeholder: "Android 14 · 1.0 · 后置镜头"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: 出现问题的位置 / Area
+      options:
+        - 预览或镜头
+        - 时间或水印
+        - 定位或地图
+        - 拍照或保存
+        - 其他
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 请注明拍摄方向、权限状态和水印模板。
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 预期和实际结果 / Expected and actual behavior
+    validations:
+      required: true

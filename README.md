@@ -1,8 +1,10 @@
 # 咔谱咔立得 · Kap Camera
 
+[![Android CI](https://github.com/lhtakagi/kap_camera/actions/workflows/android.yml/badge.svg)](https://github.com/lhtakagi/kap_camera/actions/workflows/android.yml) [![v1.0.0](https://img.shields.io/badge/release-v1.0.0-176c65)](https://github.com/lhtakagi/kap_camera/releases/tag/v1.0.0) [![APK downloads](https://img.shields.io/github/downloads/lhtakagi/kap_camera/v1.0.0/kap_camera-1.0.apk?label=APK%20downloads)](https://github.com/lhtakagi/kap_camera/releases/tag/v1.0.0)
+
 给照片加上时间、地点和一句备注。拍摄前就能看到水印效果，长按拖动即可避开画面主体。适合旅行记录、日常随拍和项目照片整理。
 
-[下载 Android 测试版](https://github.com/lhtakagi/kap_camera/releases/tag/v1.0.0) · [反馈问题](https://github.com/lhtakagi/kap_camera/issues)
+**[下载 v1.0.0 测试版 APK](https://github.com/lhtakagi/kap_camera/releases/download/v1.0.0/kap_camera-1.0.apk)** · [English](README.en.md) · [反馈问题](https://github.com/lhtakagi/kap_camera/issues/new/choose) · [更新记录](CHANGELOG.md) · [架构与计划](CONTRIBUTING.md)
 
 **Android 8.0+**　|　**Kotlin · CameraX · Jetpack Compose**　|　无需注册，无广告
 
@@ -43,3 +45,8 @@ Windows 运行 `gradlew.bat :app:assembleDebug :app:testDebugUnitTest`。APK 在
 建议实机测试横竖屏、前后镜头、拖动后成片位置、离线手填、拒绝定位权限、相册保存与原片对照。
 
 
+
+
+## 自动检查
+
+[Android CI](https://github.com/lhtakagi/kap_camera/actions/workflows/android.yml) 在代码或构建配置变更及拉取请求中运行单元测试、构建调试包。临时产物保留 7 天，签名可能与发布版不同。日常安装请使用上方的 Release 链接。
