@@ -2,7 +2,7 @@
 
 给照片加上时间、地点和一句备注。拍摄前就能看到水印效果，长按拖动即可避开画面主体。适合旅行记录、日常随拍和项目照片整理。
 
-[下载 Android 测试版](https://github.com/lhtakagi/KapuCamera/releases/tag/v1.0.0) · [反馈问题](https://github.com/lhtakagi/KapuCamera/issues)
+[下载 Android 测试版](https://github.com/lhtakagi/kap_camera/releases/tag/v1.0.0) · [反馈问题](https://github.com/lhtakagi/kap_camera/issues)
 
 **Android 8.0+**　|　**Kotlin · CameraX · Jetpack Compose**　|　无需注册，无广告
 
@@ -41,4 +41,5 @@
 Windows 运行 `gradlew.bat :app:assembleDebug :app:testDebugUnitTest`。APK 在 app/build/outputs/apk/debug/。源码包不含签名密钥，其他环境构建的调试包签名可能不同。
 
 建议实机测试横竖屏、前后镜头、拖动后成片位置、离线手填、拒绝定位权限、相册保存与原片对照。
+
 
